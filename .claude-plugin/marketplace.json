@@ -1,0 +1,20 @@
+{
+  "name": "claude-tool-stats",
+  "owner": {
+    "name": "nagata-nobuhiro"
+  },
+  "metadata": {
+    "description": "Claude Codeのツール使用頻度を分析・可視化するプラグイン"
+  },
+  "plugins": [
+    {
+      "name": "tool-stats",
+      "source": "./plugin",
+      "description": "セッションデータからツール使用頻度を集計し、Tool Search Tool向けの最適化推奨を表示します。",
+      "version": "0.1.0",
+      "author": {
+        "name": "nagata-nobuhiro"
+      }
+    }
+  ]
+}
